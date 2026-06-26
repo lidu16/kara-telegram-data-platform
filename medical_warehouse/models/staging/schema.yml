@@ -1,0 +1,31 @@
+﻿version: 2
+
+models:
+  - name: stg_telegram_messages
+    description: "Cleaned staging model for telegram messages"
+    columns:
+      - name: message_id
+        description: "Unique identifier for each message"
+        tests:
+          - unique
+          - not_null
+      - name: channel_name
+        description: "Name of the Telegram channel"
+        tests:
+          - not_null
+      - name: message_date
+        description: "Timestamp of the message"
+        tests:
+          - not_null
+      - name: message_text
+        description: "Full text content of the message"
+      - name: has_media
+        description: "Whether the message contains media"
+      - name: views
+        description: "Number of views"
+      - name: forwards
+        description: "Number of forwards"
+      - name: message_length
+        description: "Length of the message text in characters"
+      - name: has_image_flag
+        description: "1 if message has media, 0 otherwise"

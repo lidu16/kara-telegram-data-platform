@@ -1,0 +1,32 @@
+message_id,channel_name,category,num_detections,detections_json
+196313,tikvahpharma,other,1,"[{""class_name"": ""laptop"", ""confidence"": 0.709}]"
+196312,tikvahpharma,other,1,"[{""class_name"": ""refrigerator"", ""confidence"": 0.336}]"
+196311,tikvahpharma,other,0,[]
+196310,tikvahpharma,other,0,[]
+196295,tikvahpharma,lifestyle,2,"[{""class_name"": ""person"", ""confidence"": 0.392}, {""class_name"": ""sports ball"", ""confidence"": 0.297}]"
+196288,tikvahpharma,other,1,"[{""class_name"": ""bowl"", ""confidence"": 0.364}]"
+196286,tikvahpharma,other,2,"[{""class_name"": ""book"", ""confidence"": 0.334}, {""class_name"": ""toothbrush"", ""confidence"": 0.256}]"
+196271,tikvahpharma,other,1,"[{""class_name"": ""refrigerator"", ""confidence"": 0.336}]"
+196270,tikvahpharma,other,0,[]
+196269,tikvahpharma,other,0,[]
+196268,tikvahpharma,other,1,"[{""class_name"": ""bowl"", ""confidence"": 0.364}]"
+196344,tikvahpharma,other,3,"[{""class_name"": ""tv"", ""confidence"": 0.695}, {""class_name"": ""microwave"", ""confidence"": 0.436}, {""class_name"": ""clock"", ""confidence"": 0.279}]"
+196343,tikvahpharma,other,0,[]
+196340,tikvahpharma,other,1,"[{""class_name"": ""laptop"", ""confidence"": 0.709}]"
+196339,tikvahpharma,other,1,"[{""class_name"": ""refrigerator"", ""confidence"": 0.336}]"
+196338,tikvahpharma,other,0,[]
+196337,tikvahpharma,other,0,[]
+196313,tikvahpharma,other,1,"[{""class_name"": ""laptop"", ""confidence"": 0.709}]"
+196312,tikvahpharma,other,1,"[{""class_name"": ""refrigerator"", ""confidence"": 0.336}]"
+196311,tikvahpharma,other,0,[]
+196310,tikvahpharma,other,0,[]
+196295,tikvahpharma,lifestyle,2,"[{""class_name"": ""person"", ""confidence"": 0.392}, {""class_name"": ""sports ball"", ""confidence"": 0.297}]"
+196288,tikvahpharma,other,1,"[{""class_name"": ""bowl"", ""confidence"": 0.364}]"
+196286,tikvahpharma,other,2,"[{""class_name"": ""book"", ""confidence"": 0.334}, {""class_name"": ""toothbrush"", ""confidence"": 0.256}]"
+196271,tikvahpharma,other,1,"[{""class_name"": ""refrigerator"", ""confidence"": 0.336}]"
+196270,tikvahpharma,other,0,[]
+196269,tikvahpharma,other,0,[]
+196268,tikvahpharma,other,1,"[{""class_name"": ""bowl"", ""confidence"": 0.364}]"
+196247,tikvahpharma,other,1,"[{""class_name"": ""laptop"", ""confidence"": 0.709}]"
+196246,tikvahpharma,lifestyle,7,"[{""class_name"": ""laptop"", ""confidence"": 0.952}, {""class_name"": ""laptop"", ""confidence"": 0.913}, {""class_name"": ""tv"", ""confidence"": 0.829}, {""class_name"": ""person"", ""confidence"": 0.824}, {""class_name"": ""tv"", ""confidence"": 0.807}, {""class_name"": ""person"", ""confidence"": 0.417}, {""class_name"": ""keyboard"", ""confidence"": 0.307}]"
+196225,tikvahpharma,other,0,[]
